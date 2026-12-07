@@ -102,6 +102,7 @@ sealed class RenameWindow : Form
     {
         Text = T("Title");
         StartPosition = FormStartPosition.CenterScreen;
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         ClientSize = new Size(1060, 620);
         MinimumSize = new Size(790, 450);
         Font = new Font("맑은 고딕", 10);

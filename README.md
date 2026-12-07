@@ -19,7 +19,7 @@ On Windows with .NET Framework 4.x, open PowerShell in the repository and run:
 
 ```powershell
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
-& $compiler /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll SubtitleRenamer.cs
+& $compiler /nologo /target:winexe /win32icon:SubtitleRenamer.ico /r:System.Windows.Forms.dll /r:System.Drawing.dll SubtitleRenamer.cs
 ```
 
 Run the built-in checks with:
